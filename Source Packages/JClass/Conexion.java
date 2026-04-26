@@ -11,7 +11,7 @@ public class Conexion {
     public Conexion() {
         try {
             Class.forName("com.mysql.cj.jdbc.Driver");
-            cn = DriverManager.getConnection("jdbc:mysql://localhost:3306/sistema_biblioteca", "root", "");
+            cn = DriverManager.getConnection("jdbc:mysql://localhost:YOU-PORT/NOMBRE-DATABASE", "root", "contraseña");
             System.out.println("Coneccion exitosa");
         } catch (Exception e) {
             System.out.println("Error en coneccion");
